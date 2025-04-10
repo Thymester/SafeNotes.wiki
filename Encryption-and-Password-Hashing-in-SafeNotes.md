@@ -1,6 +1,6 @@
 # Our Encryption:
 SafeNotes employs robust encryption and password hashing techniques to ensure the security and privacy of your notes and journal entries. 
-## Below is a detailed explanation of how these mechanisms are implemented:
+## A detailed explanation of how these mechanisms are implemented:
 Password hashing is used to store user passwords securely. Instead of saving the plain text password, SafeNotes hashes the password using the SHA-256 algorithm. This ensures that even if the password storage is compromised, the actual passwords remain protected.
 ### Here is our hashing function:
 ```

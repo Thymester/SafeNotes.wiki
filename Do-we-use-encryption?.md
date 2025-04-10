@@ -1,22 +1,26 @@
-# Why not use encryption?
-We chose not to use encryption because the idea behind SafeNotes is to add an extra layer of security to your notes, not to be a 100% foolproof solution to securing your notes. There are still pros to using encryption even on a local machine, which is how SafeNotes operates. However, I will also review this in detail in the following heading. Still, as it stands right now, the application will not incorporate encryption during this time; however, in the future, it is definitely possible, because I do not think that level of security and privacy is needed when the goal, right now, is to provide safety from those using your computer. Many still journal and write notes in a notebook that they have to hide from people; at least with this application, you do not have to worry about hiding anything from anyone because SafeNotes does it for you.
+# Why use encryption?
+
+We have decided to incorporate encryption into SafeNotes to significantly enhance the security of your notes. With this added layer of protection, our goal is not just to provide basic safety, but to offer a more robust solution that ensures your privacy and security. While SafeNotes was initially designed to protect against casual access, the integration of encryption allows users to benefit from stronger safeguards, making it a more comprehensive tool for securing personal journals.
 
 ## How does SafeNotes secure your journals?
-SafeNotes secures journal entries primarily through the following methods:
 
-1. Password Protection: Users must set a password during registration, which is then used for subsequent logins. This password is stored in the application settings (Properties.Settings.Default.setUserPassword).
-2. File Obfuscation: When journal entries are saved to the entries.txt file, the actual content is replaced with asterisks (*) to obscure the text. This is done to prevent casual viewing of the file contents.
-3. User Authentication: The application checks if the user is logged in before allowing access to the journal entries. This is controlled by the setIsUserLoggedIn setting.
-4. Notifications: The application provides notifications for various actions such as adding, editing, and deleting entries, which helps keep the user informed about the state of their data.
+SafeNotes secures journal entries through the following methods:
 
-## I will also address the drawbacks of SafeNotes:
-While the current implementation provides a basic level of security through password protection and file obfuscation, it does not offer robust protection against more determined attacks. 
+1. **Password Protection**: During registration, users set a password that is required for subsequent logins. This password is securely hashed and stored in the application settings.
+2. **File Encryption**: Journal entries are stored in an encrypted format using a strong encryption algorithm (e.g., AES). This means that even if the entries.txt file is accessed without permission, the contents remain unreadable without the correct decryption key.
+3. **User Authentication**: SafeNotes checks if the user is logged in before granting access to journal entries, ensuring that only authorized users can view the information.
+4. **Notifications**: Users receive notifications for actions such as adding, editing, and deleting entries, keeping them informed about the state of their data.
 
-### Here are some potential risks and or issues:
-• Password Storage: Storing passwords in plain text within application settings is not secure. It is recommended that hash passwords be stored using a strong hashing algorithm (e.g., SHA-256) instead.
+## Addressing potential drawbacks of SafeNotes:
 
-• File Encryption: Obfuscating the file content with asterisks is not secure. Encrypting the journal entries using a strong encryption algorithm (e.g., AES) would provide much better security. This ensures that even if the entries.txt file is accessed, the content remains unreadable without the correct decryption key.
+While we have significantly improved security through password protection and file encryption, it's important to remain aware of potential risks and issues:
 
-## What are the plans to enhance the security of SafeNotes?
-1. **Password Hashing**: Instead of storing passwords in plain text, store a hashed version using a strong hashing algorithm (e.g., SHA-256). This way, even if someone accesses the settings file, they cannot easily retrieve the original password.
-2. **File Encryption**: Encrypt the entries.txt file using a strong encryption algorithm (e.g., AES). This ensures that even if someone accesses the file, they cannot read its contents without the decryption key.
+1. **Password Security**: Although we now use hashed passwords, it is crucial to encourage users to choose strong and unique passwords to enhance security further.
+2. **Encryption Key Management**: Users must take care to securely manage their encryption keys, as losing the key could result in inaccessible journal entries.
+
+## Future plans to enhance the security of SafeNotes:
+
+1. **Enhanced Password Policies**: We will implement guidelines to encourage users to create stronger passwords and provide tools for password strength assessment.
+2. **Key Management Solutions**: Implementing features that help users manage their encryption keys more effectively, including recovery options and secure storage.
+
+By integrating encryption and continuing to enhance our security measures, SafeNotes aims to provide a reliable solution for preserving your privacy while journaling.

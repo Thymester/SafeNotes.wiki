@@ -1,7 +1,7 @@
 # Minimum System Requirements
 **Operating System**: Windows 10 or later
 
-**Processor**: 1 GHz or faster processor
+**Processor**: AMD or Intel 1.5 GHz or faster dual-core processor
 
 **Memory**: 2 GB RAM
 
@@ -11,7 +11,7 @@
 # Recommended System Requirements
 **Operating System**: Windows 11 or later
 
-**Processor**: 2 GHz or faster dual-core processor
+**Processor**: AMD or Intel 2 GHz or faster quad-core processor
 
 **Memory**: 4 GB RAM or more
 

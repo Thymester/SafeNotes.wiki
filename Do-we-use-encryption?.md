@@ -16,7 +16,7 @@ SafeNotes secures journal entries through the following methods:
 While we have significantly improved security through password protection and file encryption, it's important to remain aware of potential risks and issues:
 
 1. **Password Security**: Although we now use hashed passwords, it is crucial to encourage users to choose strong and unique passwords to enhance security further.
-2. **Encryption Key Management**: Users must take care to securely manage their encryption keys, as losing the key could result in inaccessible journal entries.
+2. **Encryption Key Management**: Users must take care to securely manage their passwords, as losing your password could result in inaccessible journal entries.
 
 ## Future plans to enhance the security of SafeNotes:
 
